@@ -1,1 +1,1 @@
-Esto debería generar un problema de fusión
+Adding a new line 
